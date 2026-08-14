@@ -1,0 +1,33 @@
+This is README file for Algorithm PA#3
+Author: 陳品霖 B11901190
+Date:
+=====
+SYNOPSIS:
+
+cb <input_file_name> <output_file_name>
+
+This program supports methods of generating the solutions of the cycle breaking problem
+=====
+DIRECTORY:
+
+bin/	  executable binary
+doc/	  reports
+inputs/   input data
+outputs/  output result
+lib/	  library
+src/ 	  source C++ codes
+======
+HOW TO COMPILE:
+
+	Under the root directory of this PA, simply type
+	make
+======
+HOW TO RUN:
+
+	cd bin/
+	./bin/cb <input_file_name> <output_file_name>
+	For example,
+	under <student_id>_pa3
+	./bin/cb inputs/public_case_1.in outputs/public_case_1.out
+======
+OTHER NOTICE:
